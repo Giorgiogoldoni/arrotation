@@ -370,7 +370,10 @@
     "n": 17,
     "positivi": 88
    },
-   "ingresso": null,
+   "ingresso": {
+    "data": "2026-12-03",
+    "prezzo": 11.264
+   },
    "esiti": {}
   },
   {
@@ -397,9 +400,57 @@
     "prezzo": 61.93
    },
    "esiti": {}
+  },
+  {
+   "k": "LGGL.MI|mom|2026-12-03",
+   "t": "LGGL.MI",
+   "nome": "L&G GLOBAL EQUITY UCITS ETF",
+   "sistema": "mom",
+   "sistema_nome": "Momentum",
+   "data_segnale": "2026-12-03",
+   "registrata": "2026-12-03",
+   "famiglie": [
+    "Trend",
+    "Momentum",
+    "Indicatori"
+   ],
+   "confluenza": 3,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 0.2,
+    "n": 22,
+    "positivi": 82
+   },
+   "ingresso": null,
+   "esiti": {}
+  },
+  {
+   "k": "EXVM.MI|cd|2026-11-30",
+   "t": "EXVM.MI",
+   "nome": "ISHARES EB.REXX GOV.GER. 0-1YR UCITS ETF",
+   "sistema": "cd",
+   "sistema_nome": "Compra dal (G)",
+   "data_segnale": "2026-11-30",
+   "registrata": "2026-12-03",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 0.1,
+    "n": 26,
+    "positivi": 81
+   },
+   "ingresso": {
+    "data": "2026-12-01",
+    "prezzo": 76.92
+   },
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-03 12:22 UTC"
+ "aggiornato": "2026-12-03 21:25 UTC"
 }

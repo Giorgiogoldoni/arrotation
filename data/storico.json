@@ -421,7 +421,10 @@
     "n": 22,
     "positivi": 82
    },
-   "ingresso": null,
+   "ingresso": {
+    "data": "2026-12-04",
+    "prezzo": 24.575
+   },
    "esiti": {}
   },
   {
@@ -448,9 +451,56 @@
     "prezzo": 76.92
    },
    "esiti": {}
+  },
+  {
+   "k": "XEWE.MI|mom|2026-12-04",
+   "t": "XEWE.MI",
+   "nome": "Xtrackers S&P 500 Equal Weight Scored & Screened UCITS ETF",
+   "sistema": "mom",
+   "sistema_nome": "Momentum",
+   "data_segnale": "2026-12-04",
+   "registrata": "2026-12-04",
+   "famiglie": [
+    "Trend",
+    "Momentum"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 1.0,
+    "n": 17,
+    "positivi": 88
+   },
+   "ingresso": null,
+   "esiti": {}
+  },
+  {
+   "k": "XZE5.MI|mom|2026-11-30",
+   "t": "XZE5.MI",
+   "nome": "EUR CORP B SH DU SRI PAB UCITS ETF",
+   "sistema": "mom",
+   "sistema_nome": "Momentum",
+   "data_segnale": "2026-11-30",
+   "registrata": "2026-12-04",
+   "famiglie": [
+    "Trend",
+    "Momentum"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 0.2,
+    "n": 27,
+    "positivi": 78
+   },
+   "ingresso": {
+    "data": "2026-12-01",
+    "prezzo": 47.865
+   },
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-04 10:58 UTC"
+ "aggiornato": "2026-12-04 18:48 UTC"
 }

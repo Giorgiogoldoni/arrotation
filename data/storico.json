@@ -472,8 +472,7 @@
     "positivi": 88
    },
    "ingresso": null,
-   "esiti": {},
-   "nota": "Barra del segnale non trovata nel grafico di big"
+   "esiti": {}
   },
   {
    "k": "XZE5.MI|mom|2026-11-30",
@@ -503,5 +502,5 @@
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-05 18:40 UTC"
+ "aggiornato": "2026-12-06 03:05 UTC"
 }

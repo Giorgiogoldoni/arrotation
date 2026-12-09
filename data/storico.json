@@ -425,7 +425,14 @@
     "data": "2026-12-01",
     "prezzo": 61.93
    },
-   "esiti": {}
+   "esiti": {
+    "5": {
+     "data": "2026-12-08",
+     "ret": 0.08,
+     "base": 0.08,
+     "eccesso": 0.0
+    }
+   }
   },
   {
    "k": "LGGL.MI|mom|2026-12-03",
@@ -545,5 +552,5 @@
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-08 21:48 UTC"
+ "aggiornato": "2026-12-09 06:32 UTC"
 }

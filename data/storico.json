@@ -362,6 +362,12 @@
      "ret": 0.16,
      "base": -0.06,
      "eccesso": 0.22
+    },
+    "10": {
+     "data": "2026-12-14",
+     "ret": 0.36,
+     "base": -0.05,
+     "eccesso": 0.41
     }
    }
   },
@@ -394,6 +400,12 @@
      "ret": 0.38,
      "base": 0.01,
      "eccesso": 0.37
+    },
+    "10": {
+     "data": "2026-12-14",
+     "ret": 0.58,
+     "base": 0.14,
+     "eccesso": 0.44
     }
    }
   },
@@ -589,9 +601,54 @@
      "eccesso": 0.18
     }
    }
+  },
+  {
+   "k": "UKPH.DE|mom|2026-12-14",
+   "t": "UKPH.DE",
+   "nome": "ISHS UK PRO HGD(EOA",
+   "sistema": "mom",
+   "sistema_nome": "Momentum",
+   "data_segnale": "2026-12-14",
+   "registrata": "2026-12-15",
+   "famiglie": [
+    "Trend",
+    "Momentum",
+    "Indicatori"
+   ],
+   "confluenza": 3,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 2.9,
+    "n": 27,
+    "positivi": 74
+   },
+   "ingresso": null,
+   "esiti": {}
+  },
+  {
+   "k": "ECE.MI|k5|2026-12-11",
+   "t": "ECE.MI",
+   "nome": "UBS BBG MSCI Global Liquid Corp Sustainable UCITS ETF hEUR acc",
+   "sistema": "k5",
+   "sistema_nome": "Kamal 5",
+   "data_segnale": "2026-12-11",
+   "registrata": "2026-12-15",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 0.5,
+    "n": 18,
+    "positivi": 67
+   },
+   "ingresso": null,
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-14 09:55 UTC"
+ "aggiornato": "2026-12-15 07:25 UTC"
 }

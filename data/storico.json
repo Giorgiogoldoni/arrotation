@@ -623,7 +623,8 @@
     "positivi": 74
    },
    "ingresso": null,
-   "esiti": {}
+   "esiti": {},
+   "nota": "Barra del segnale non trovata nel grafico di big"
   },
   {
    "k": "ECE.MI|k5|2026-12-11",
@@ -650,5 +651,5 @@
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-15 07:25 UTC"
+ "aggiornato": "2026-12-15 15:57 UTC"
 }

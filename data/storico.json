@@ -535,6 +535,12 @@
      "ret": 0.03,
      "base": 0.04,
      "eccesso": -0.01
+    },
+    "10": {
+     "data": "2026-12-15",
+     "ret": 0.09,
+     "base": 0.08,
+     "eccesso": 0.01
     }
    }
   },
@@ -599,6 +605,12 @@
      "ret": 0.21,
      "base": 0.03,
      "eccesso": 0.18
+    },
+    "10": {
+     "data": "2026-12-15",
+     "ret": 0.4,
+     "base": 0.09,
+     "eccesso": 0.3
     }
    }
   },
@@ -622,9 +634,11 @@
     "n": 27,
     "positivi": 74
    },
-   "ingresso": null,
-   "esiti": {},
-   "nota": "Barra del segnale non trovata nel grafico di big"
+   "ingresso": {
+    "data": "2026-12-15",
+    "prezzo": 4.213
+   },
+   "esiti": {}
   },
   {
    "k": "ECE.MI|k5|2026-12-11",
@@ -645,11 +659,14 @@
     "n": 18,
     "positivi": 67
    },
-   "ingresso": null,
+   "ingresso": {
+    "data": "2026-12-15",
+    "prezzo": 11.922
+   },
    "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-15 15:57 UTC"
+ "aggiornato": "2026-12-16 04:40 UTC"
 }

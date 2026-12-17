@@ -515,6 +515,12 @@
      "ret": -1.73,
      "base": 0.36,
      "eccesso": -2.09
+    },
+    "10": {
+     "data": "2026-12-17",
+     "ret": -2.67,
+     "base": 0.68,
+     "eccesso": -3.35
     }
    }
   },
@@ -676,9 +682,34 @@
     "prezzo": 11.922
    },
    "esiti": {}
+  },
+  {
+   "k": "IUSP.MI|adx|2026-12-14",
+   "t": "IUSP.MI",
+   "nome": "ISHARES US PROPERTY YIELD UCITS ETF",
+   "sistema": "adx",
+   "sistema_nome": "ADX",
+   "data_segnale": "2026-12-14",
+   "registrata": "2026-12-17",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 2.5,
+    "n": 15,
+    "positivi": 60
+   },
+   "ingresso": {
+    "data": "2026-12-15",
+    "prezzo": 29.475
+   },
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-17 02:07 UTC"
+ "aggiornato": "2026-12-17 16:20 UTC"
 }

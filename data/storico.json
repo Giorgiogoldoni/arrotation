@@ -719,9 +719,31 @@
     "prezzo": 29.475
    },
    "esiti": {}
+  },
+  {
+   "k": "GGRW.MI|cd|2026-12-22",
+   "t": "GGRW.MI",
+   "nome": "WisdomTree Glb Qual Div Growth UCITS ETF",
+   "sistema": "cd",
+   "sistema_nome": "Compra dal (G)",
+   "data_segnale": "2026-12-22",
+   "registrata": "2026-12-23",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 0.9,
+    "n": 22,
+    "positivi": 86
+   },
+   "ingresso": null,
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-22 17:26 UTC"
+ "aggiornato": "2026-12-23 02:00 UTC"
 }

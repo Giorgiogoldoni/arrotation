@@ -668,7 +668,14 @@
     "data": "2026-12-15",
     "prezzo": 4.213
    },
-   "esiti": {}
+   "esiti": {
+    "5": {
+     "data": "2026-12-23",
+     "ret": 2.75,
+     "base": 0.27,
+     "eccesso": 2.48
+    }
+   }
   },
   {
    "k": "ECE.MI|k5|2026-12-11",
@@ -718,7 +725,14 @@
     "data": "2026-12-15",
     "prezzo": 29.475
    },
-   "esiti": {}
+   "esiti": {
+    "5": {
+     "data": "2026-12-23",
+     "ret": 2.32,
+     "base": 0.31,
+     "eccesso": 2.01
+    }
+   }
   },
   {
    "k": "GGRW.MI|cd|2026-12-22",
@@ -741,9 +755,31 @@
    },
    "ingresso": null,
    "esiti": {}
+  },
+  {
+   "k": "EXH6.DE|azb|2026-12-23",
+   "t": "EXH6.DE",
+   "nome": "IS.S.E.600 MEDIA U.ETF A.",
+   "sistema": "azb",
+   "sistema_nome": "Az BUY2/BUY3",
+   "data_segnale": "2026-12-23",
+   "registrata": "2026-12-24",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 1.2,
+    "n": 36,
+    "positivi": 61
+   },
+   "ingresso": null,
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-23 02:00 UTC"
+ "aggiornato": "2026-12-24 02:19 UTC"
 }

@@ -776,10 +776,11 @@
     "positivi": 61
    },
    "ingresso": null,
-   "esiti": {}
+   "esiti": {},
+   "nota": "Barra del segnale non trovata nel grafico di big"
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-24 02:19 UTC"
+ "aggiornato": "2026-12-24 17:05 UTC"
 }

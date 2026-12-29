@@ -753,7 +753,10 @@
     "n": 22,
     "positivi": 86
    },
-   "ingresso": null,
+   "ingresso": {
+    "data": "2026-12-28",
+    "prezzo": 38.0
+   },
    "esiti": {}
   },
   {
@@ -775,11 +778,14 @@
     "n": 36,
     "positivi": 61
    },
-   "ingresso": null,
+   "ingresso": {
+    "data": "2026-12-28",
+    "prezzo": 36.485
+   },
    "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-28 20:39 UTC"
+ "aggiornato": "2026-12-29 04:09 UTC"
 }

@@ -336,6 +336,12 @@
      "ret": -2.88,
      "base": 0.23,
      "eccesso": -3.11
+    },
+    "10": {
+     "data": "2026-12-30",
+     "ret": 1.57,
+     "base": 0.81,
+     "eccesso": 0.76
     }
    }
   },
@@ -783,9 +789,34 @@
     "prezzo": 36.485
    },
    "esiti": {}
+  },
+  {
+   "k": "GRC.MI|k5|2026-12-29",
+   "t": "GRC.MI",
+   "nome": "Amundi MSCI Greece UCITS ETF-D",
+   "sistema": "k5",
+   "sistema_nome": "Kamal 5",
+   "data_segnale": "2026-12-29",
+   "registrata": "2026-12-31",
+   "famiglie": [
+    "Trend",
+    "Indicatori"
+   ],
+   "confluenza": 2,
+   "classifica": {
+    "orizzonte": "20",
+    "eccesso": 1.0,
+    "n": 49,
+    "positivi": 80
+   },
+   "ingresso": {
+    "data": "2026-12-30",
+    "prezzo": 2.8
+   },
+   "esiti": {}
   }
  ],
  "chiuse": [],
  "versione": 1,
- "aggiornato": "2026-12-30 17:30 UTC"
+ "aggiornato": "2026-12-31 02:19 UTC"
 }
